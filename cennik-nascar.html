@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nascar - Warsztat samochodowy | Krotoszyn</title>
+    <meta name="description" content="Warsztat samochodowy w Krotoszynie – serwis, diagnostyka, regeneracja DPF, stacja kontroli pojazdów. Zaufany mechanik w Krotoszynie.">
+    <link rel="stylesheet" href="./sass/main.css">
+    <script src="https://kit.fontawesome.com/6b54bc24a8.js" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,700&display=swap" rel="stylesheet">
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Warsztat Premio – Krotoszyn",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ul. Przykładowa 1",
+    "addressLocality": "Krotoszyn",
+    "postalCode": "63-700",
+    "addressCountry": "PL"
+  },
+  "telephone": "+48-XXX-XXX-XXX",
+  "url": "https://twojadomena.pl",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "202"
+  }
+}
+</script>
+
+</head>
+<body>
+
+
+<section class="top-section" id="home">
+
+  <nav class="navbar" id="navbar" aria-label="Nawigacja główna">
+
+    <!-- MOBILE -->
+    <div class="navbar-mobile">
+      <a href="./index.html#home" class="logo-link" aria-label="Strona główna – Premio Krotoszyn">
+        <!-- 
+          ZMIANA: alt opisuje warsztat, nie "nascar"
+          ZMIANA: dodano width/height dla CLS (Cumulative Layout Shift)
+        -->
+        <img
+          src="./img/premio-logo.svg"
+          alt="Premio – warsztat samochodowy Krotoszyn"
+          class="logo-photo"
+          width="160"
+          height="48"
+          loading="eager"
+        >
+      </a>
+
+      <!-- ZMIANA: dodano aria-label i aria-expanded jest już OK -->
+      <button
+        class="navbar-toggle"
+        id="navbar-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Otwórz menu nawigacyjne"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="menu-mobile" id="mobile-menu" role="region" aria-label="Menu mobilne">
+      <ul class="menu-mobile-list">
+        <!-- ZMIANA: href poprawione na właściwe sekcje -->
+        <li class="menu-item"><a href="./index.html#serwis"     class="menu-link">Serwis samochodowy</a></li>
+        <li class="menu-item"><a href="./index.html#serwis"        class="menu-link">Regeneracja DPF</a></li>
+        <li class="menu-item"><a href="./index.html#serwis"   class="menu-link">Stacja kontroli pojazdów</a></li>
+        <li class="menu-item"><a href="./index.html#promocje"   class="menu-link">Promocje</a></li>
+        <li class="menu-item"><a href="./index.html#opinie"     class="menu-link">Opinie</a></li>
+        <li class="menu-item"><a href="./index.html#kontakt" class="menu-link">Kontakt</a></li>
+      </ul>
+
+      <div class="booking">
+        <!-- ZMIANA: aria-label na przyciskach, ikony z aria-hidden -->
+        <a href="./rezerwacja.html" class="booking-link booking-meet" aria-label="Zarezerwuj termin wizyty">
+          <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+          Zarezerwuj termin
+        </a>
+        <!-- ZMIANA: href powinno zawierać numer tel -->
+        <a href="tel:+48XXXXXXXXX" class="booking-link booking-phone" aria-label="Zadzwoń do warsztatu">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          Zadzwoń
+        </a>
+      </div>
+    </div>
+
+    <!-- DESKTOP -->
+    <div class="navbar-desktop">
+      <div class="company-link">
+        <a href="./index.html#home" class="logo-link" aria-label="Strona główna – Premio Krotoszyn">
+          <img
+            src="./img/premio-logo.svg"
+            alt="Premio – warsztat samochodowy Krotoszyn"
+            class="logo-photo"
+            width="160"
+            height="48"
+            loading="eager"
+          >
+        </a>
+      </div>
+
+      <ul class="menu-desktop" role="list">
+        <!-- ZMIANA: usunięto mylącą klasę "link-course", poprawiono href -->
+        <li class="menu-item"><a href="./index.html#serwis"   class="menu-link">Serwis</a></li>
+        <li class="menu-item"><a href="./index.html#serwis"      class="menu-link">Regeneracja DPF</a></li>
+        <li class="menu-item"><a href="./index.html#serwis" class="menu-link">Stacja kontroli</a></li>
+        <li class="menu-item"><a href="./index.html#promocje"   class="menu-link">Promocje</a></li>
+        <li class="menu-item"><a href="./index.html#kontakt" class="menu-link">Kontakt</a></li>
+      </ul>
+
+      <div class="booking-desktop">
+        <a href="./rezerwacja.html" class="booking-desktop-link" aria-label="Zarezerwuj termin wizyty w warsztacie">
+          <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+          Zarezerwuj termin
+        </a>
+      </div>
+    </div>
+
+  </nav>
+
+  <header class="site-header header-sec">
+    <div class="wrapper">
+      <div class="bcg-shadow" aria-hidden="true"></div>
+
+      <div class="header-box">
+
+        <div class="offer-decoration-header" aria-hidden="true">
+          <hr>
+          <p class="offer-decoration-text-header">Cennik Usług</p>
+        </div>
+
+     
+        <h1 class="header-title">
+        <span> PPHU Nascar</span> - Konkurencyjne ceny  i fachowa robota
+        </h1>
+
+
+        <div class="header-btn">
+          <!-- ZMIANA: href musi prowadzić do właściwej strony/sekcji -->
+          <a href="#price-section"     class="header-link header-link-contact">Zobacz cennik</a>
+          <a href="https://nascar.com.pl/termin"  class="header-link header-link-booking">Zarezerwuj termin</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="white-block white-block-left" aria-hidden="true"></div>
+  </header>
+
+</section>
+    
+<section class="price-section" id="price-section">
+    <div class="wrapper"> 
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Diagnostyka</span>
+            <div class="icon">+</div>
+        </button>
+       
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Diagnostyka komputerowa silnika</span> <span class="service-price">150 zł</span></li>
+                    <li class="price-item"><span>Wyszukiwanie usterek elektrycznych</span> <span class="service-price">od 200 zł</span></li>
+                    <li class="price-item"><span>Sprawdzenie parametrów LIVE DATA</span> <span class="service-price">180 zł</span></li>
+                    <li class="price-item"><span>Kasowanie błędów i inspekcji</span> <span class="service-price">80 zł</span></li>
+                </ul>
+            </div>
+        
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Ogumienie</span>
+            <div class="icon">+</div>
+        </button>
+       
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Wymiana opon (felgi stalowe)</span> <span class="service-price">od 120 zł</span></li>
+                    <li class="price-item"><span>Wymiana opon (felgi aluminiowe)</span> <span class="service-price">od 160 zł</span></li>
+                    <li class="price-item"><span>Wyważanie kół kpl.</span> <span class="service-price">80 zł</span></li>
+                    <li class="price-item"><span>Naprawa przebitej opony</span> <span class="service-price">60 zł</span></li>
+                </ul>
+            </div>
+       
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Zawieszenie i Geometria</span>
+            <div class="icon">+</div>
+        </button>
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Sprawdzenie stanu zawieszenia</span> <span class="service-price">80 zł</span></li>
+                    <li class="price-item"><span>Geometria kół 3D</span> <span class="service-price">150 zł</span></li>
+                    <li class="price-item"><span>Wymiana wahacza (szt.)</span> <span class="service-price">od 250 zł</span></li>
+                    <li class="price-item"><span>Wymiana amortyzatorów (para)</span> <span class="service-price">od 350 zł</span></li>
+                </ul>
+          
+        </div>
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Układ hamulcowy</span>
+            <div class="icon">+</div>
+        </button>
+       
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Wymiana klocków przód</span> <span class="service-price">od 200 zł</span></li>
+                    <li class="price-item"><span>Wymiana tarcz i klocków</span> <span class="service-price">od 450 zł</span></li>
+                    <li class="price-item"><span>Wymiana płynu hamulcowego</span> <span class="service-price">150 zł</span></li>
+                    <li class="price-item"><span>Regulacja hamulca ręcznego</span> <span class="service-price">80 zł</span></li>
+                </ul>
+            </div>
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Klimatyzacja i Układ wydechowy</span>
+            <div class="icon">+</div>
+        </button>
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Serwis klimatyzacji (nabicie)</span> <span class="service-price">od 250 zł</span></li>
+                    <li class="price-item"><span>Ozonowanie wnętrza</span> <span class="service-price">80 zł</span></li>
+                    <li class="price-item"><span>Spawanie tłumika</span> <span class="service-price">od 150 zł</span></li>
+                    <li class="price-item"><span>Wymiana tłumika końcowego</span> <span class="service-price">od 200 zł</span></li>
+                </ul>
+        </div>
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Oleje i Akumulatory</span>
+            <div class="icon">+</div>
+        </button>
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Wymiana oleju i filtra</span> <span class="service-price">150 zł</span></li>
+                    <li class="price-item"><span>Wymiana filtrów (kpl.)</span> <span class="service-price">od 250 zł</span></li>
+                    <li class="price-item"><span>Test i wymiana akumulatora</span> <span class="service-price">od 50 zł</span></li>
+                    <li class="price-item"><span>Adaptacja nowego akumulatora</span> <span class="service-price">100 zł</span></li>
+                </ul>
+        </div>
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Regeneracja filtrów (DPF/FAP)</span>
+            <div class="icon">+</div>
+        </button>
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Samochody Osobowe</span> <span class="service-price">od 450 do 499 zł</span></li>
+                    <li class="price-item"><span>Samochody Dostawcze</span> <span class="service-price">od 450 do 499 zł</span></li>
+                    <li class="price-item"><span>Samochody Ciężarowe</span> <span class="service-price">od 899 do 999 zł</span></li>
+                    <li class="price-item"><span>Pojazdy Rolnicze i Inne</span> <span class="service-price">od 499 do 599 zł</span></li>
+                </ul>
+        </div>
+    </div>
+
+    <div class="price-item-main">
+        <button class="price-header">
+            <span class="category-title">Badania Techniczne (SKP)</span>
+            <div class="icon">+</div>
+        </button>
+            <div class="price-content">
+                <ul class="price-list">
+                    <li class="price-item"><span>Samochód osobowy (do 3,5t)</span> <span class="service-price">149 zł</span></li>
+                    <li class="price-item"><span>Samochód z instalacją LPG</span> <span class="service-price">161 zł</span></li>
+                    <li class="price-item"><span>Motocykl</span> <span class="service-price">63 zł</span></li>
+                    <li class="price-item"><span>Przyczepa</span> <span class="service-price">79 zł</span></li>
+                    <li class="price-item"><span>Pierwsze badanie (do 3,5t)</span> <span class="service-price">98 zł</span></li>
+                    <li class="price-item"><span>Badanie TAXI</span> <span class="service-price">141 zł</span></li>
+                    <li class="price-item"><span>Pojazd po kolizji drogowej</span> <span class="service-price">192 zł</span></li>
+                    <li class="price-item"><span>Montaż haka holowniczego</span> <span class="service-price">35 zł</span></li>
+                </ul>
+            </div>
+    </div>
+ </div>
+</section>
+<section class="benefit-sec">
+  <div class="wrapper">
+    <div class="offer-decoration" aria-hidden="true">
+      <hr class=" reveal reveal--fade-up">
+      <p class="offer-decoration-text reveal reveal--fade-up">Zaufaj specjalistą</p>
+    </div>
+    <h2 class="offer-title reveal reveal--fade-up"  id="promotion-heading">
+     <span> Dlaczego </span> warto nas Wybrać?
+    </h2>
+      <ul class="benefit-list reveal reveal--fade-up delay-100">
+
+    <li class="benefit-item">
+        <i class="fa-solid fa-microchip benefit-icon"></i>
+        <p class="benfit-item-title">Precyzyjna diagnostyka</p>
+        <p class="benfetit-item-text">Analiza parametrów Live Data i geometria 3D pozwalają nam trafiać w sedno usterki, zamiast wymieniać części na oślep.</p>
+      </li>
+
+      <li class="benefit-item">
+        <i class="fa-solid fa-user-check benefit-icon"></i>
+        <p class="benfit-item-title">Własna Stacja Kontroli</p>
+        <p class="benfetit-item-text">Jako uprawniona SKP sprawdzamy Twoje auto zgodnie z rygorystycznymi normami – u nas masz pewność, że wyjeżdżasz sprawnym wozem.</p>
+      </li>
+
+      <li class="benefit-item">
+        <i class="fa-solid fa-calendar-check benefit-icon"></i>
+        <p class="benfit-item-title">30 lat doświadczenia</p>
+        <p class="benfetit-item-text">Trzy dekady w branży to tysiące rozwiązanych problemów. Łączymy rzemieślniczą solidność z nowoczesną technologią DPF/FAP.</p>
+      </li>
+
+      <li class="benefit-item">
+        <i class="fa-solid fa-handshake benefit-icon"></i>
+        <p class="benfit-item-title">Jasne zasady</p>
+        <p class="benfetit-item-text">Każdą naprawę i koszt konsultujemy z Tobą telefonicznie. Bez przykrych niespodzianek przy odbiorze i dopłat „z sufitu”.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="cnt-baner">
+  <div class="cnt-baner-img">
+    <div class="cnt-baner-shadow"></div>
+    <div class="wrapper">
+      <div class="cnt-baner-text">
+      <h2 class="cnt-baner-text-title  reveal reveal--fade-up">Jeśli szukasz zaufanego i sprawdzonego warsztatu samochodowego w Krotoszynie, zadzwoń do Naszego <span> Biura Obsługi Klienta</span> </h2>
+      <a href="tel:+48 62 7226848" class="cnt-baner-link  reveal reveal--fade-up"> <i class="fa-solid fa-phone"></i> TEL: 62 722 68 48</a>
+    </div>
+    </div>
+  </div>
+</section>
+<script>
+    document.querySelectorAll('.price-header').forEach(header => {
+    header.addEventListener('click', () => {
+        const item = header.parentElement; // .price-item-main
+        const content = item.querySelector('.price-content');
+        const wasActive = item.classList.contains('active');
+
+        // 1. Zamknij wszystkie inne otwarte sekcje (opcjonalne - tryb exclusive)
+        document.querySelectorAll('.price-item-main').forEach(otherItem => {
+            if (otherItem !== item) {
+                otherItem.classList.remove('active');
+            }
+        });
+
+        // 2. Przełącz stan aktualnego elementu
+        item.classList.toggle('active');
+
+        // 3. Płynne wyrównanie (tylko jeśli element ucieka z ekranu)
+        if (!wasActive) {
+            // Mały delay, aby przeglądarka zdążyła przeliczyć wysokość po dodaniu klasy active
+            setTimeout(() => {
+                item.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'nearest' 
+                });
+            }, 50);
+        }
+    });
+});
+</script>
+
+
+<footer class="footer">
+  <div class="footer-map">
+    <iframe 
+      title="Google Map"
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19915.72681539247!2d17.440795556871638!3d51.68979784082968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470546367b7e5f75%3A0x3a38641ba50c9cdd!2sPremio%20Nascar%20Krotoszyn!5e1!3m2!1sen!2spl!4v1770376580012!5m2!1sen!2spl"      width="100%" 
+      height="100%" 
+      style="border: 0" 
+      allowfullscreen="true" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+<div class="wrapper">
+  
+  <div class="footer-container">
+        <div class="footer-column footer-about">
+            <img src="./img/premio-logo.svg" alt="PPHU NASCAR Logo" class="footer-logo">
+            <p class="about-footer-text">Twoje zaufane miejsce na mapie Krotoszyna. Stawiamy na jakość, terminowość i pełne zadowolenie klienta.</p>
+            <ul class="contact-main-list">
+              <li> <a href="tel:+48500600700" class="footer-link-about"> <span>Adres:</span> ul. Ostrowska 157, 63-700 Krotoszyn </a>  </li>     
+              <li> <a href="tel:+48500600700" class="footer-link-about"> <span>Tel:</span> +48 500 600 700 </a> </li>   
+              <li>  <a href="mailto:biuro@nascar.com.pl" class="footer-link-about"> <span>E-mail:</span> biuro@nascar.com.pl</a>  </li>  
+            </ul>
+            <h3 class="company-inf-title">Dane firmowe:</h3>
+            <p class="company-inf">P.P.H.U. "NASCAR" AGNIESZKA NASKRĘTSKA</p>
+            <p class="company-inf"> Adres: ul. Ostrowska 157 63-700 Krotoszyn </p>
+            <p class="company-inf"> NIP: 6211138170 </p>
+            <p class="company-inf"> REGON: 250703073</p>
+        </div>
+
+        <div class="footer-column footer-departments">
+            <h3>Działy i Kontakt</h3>
+            <div class="dept">
+                <strong>Biuro:</strong> <a href="tel:+48627226848">+48 62 7226848</a><br>
+                <span>pn - pt 8:00 - 16:00</span>
+            </div>
+            <div class="dept">
+                <strong>Serwis:</strong> <a href="tel:+48668124983">+48 668 124 983</a><br>
+                <span>pn - pt 8:00 - 16:00</span>
+            </div>
+            <div class="dept">
+                <strong>Stacja Kontroli:</strong> <a href="tel:+48602259682">+48 602 259 682</a><br>
+                <span>pn - pt 8:00 - 20:00 | so 8:00 - 14:00</span>
+            </div>
+            <div class="dept">
+                <strong>Myjnia:</strong> <a href="tel:+48668675342">+48 668 675 342</a><br>
+                <span>pn - pt 8:00 - 16:00 | so 8:00 - 14:00</span>
+            </div>
+        </div>
+
+        <div class="footer-column footer-services">
+            <h3>Nasze Usługi</h3>
+            <ul class="footer-column-list">
+                <li> <a href="/mechanika" class="footer-column-link">Mechanika ogólna</a></li>
+                <li> <a href="/diagnostyka" class="footer-column-link">Diagnostyka komputerowa</a></li>
+                <li> <a href="/klimatyzacja" class="footer-column-link">Serwis klimatyzacji</a></li>
+                <li> <a href="/opony" class="footer-column-link">Wymiana opon</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column footer-nav">
+            <h3>Nawigacja</h3>
+            <nav>
+                <ul class="footer-column-list">
+                    <li> <a href="/" class="footer-column-link" >Strona Główna</a></li>
+                    <li> <a href="/uslugi" class="footer-column-link" >Nasze Usługi</a></li>
+                    <li> <a href="/o-nas" class="footer-column-link" >O Warsztacie</a></li>
+                    <li> <a href="/cennik" class="footer-column-link" >Cennik</a></li>
+                    <li> <a href="/kontakt" class="footer-column-link" >Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+
+    <div class="footer-bottom">
+    <p class="footer-bottom-text">
+      &copy; <span class="footer-year"></span> PPHU NASCAR. Wszystkie prawa zastrzeżone. <br>
+      <a href="https://gawelstudio.pl" rel="noopener" class="footer-link-creator">Created by Adrian Gaweł</a>
+    </p>
+  </div>
+
+    
+   
+</div>
+</footer>
+
+
+<script type="module" src="./script/main.js"></script>
+
+</body>
+</html>
